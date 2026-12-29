@@ -1,0 +1,213 @@
+# Y700 OneUI Toolbox — repository ignore rules
+# The public repository is documentation-only. Never commit build artifacts,
+# private development material, credentials, or personal data.
+
+# ---------------------------------------------------------------------------
+# 编译缓存、构建产物与包管理器目录 / Build outputs, caches, and packages
+# ---------------------------------------------------------------------------
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Pp]ublish/
+[Pp]ackages/
+[Dd]ist/
+[Aa]rtifacts/
+[Tt]est[Rr]esults/
+[Oo]ut/
+[Dd]ev/
+[Ff]eed/
+.vs/
+.dotnet/
+*.binlog
+*.cache
+*.pdb
+*.pri
+*.nupkg
+*.snupkg
+*.deps.json
+*.runtimeconfig.json
+project.assets.json
+project.nuget.cache
+*.exe
+*.dll
+*.sys
+*.msi
+*.msix
+*.appx
+*.cab
+
+# ---------------------------------------------------------------------------
+# 归档、内部开发资料与验收证据 / Archives, internal development material, evidence
+# 不上传未完成或未获授权的二进制、源码归档、品牌素材、截图和内部记录。
+# ---------------------------------------------------------------------------
+*.exe
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.tgz
+/work/
+/backup/
+/bak/
+/evidence/
+/qa/
+/screenshots/
+/brand/
+/release*/
+/test-*/
+/Final-Publish-*/
+/alpha.*/
+/beta.*/
+dist/
+release*/
+Source_Private/
+*.private
+*.private.*
+*.internal
+*.unsaved
+
+# ---------------------------------------------------------------------------
+# 私人实现、界面素材与修复资源 / Private implementation and assets
+# 本仓库当前仅公开文档；以下保护用于防止误提交，不代表这些目录已在仓库中。
+# ---------------------------------------------------------------------------
+/app/
+/src/*
+!/src/.gitkeep
+/Languages/*
+!/Languages/.gitkeep
+/Resources/*
+!/Resources/.gitkeep
+*.cs
+*.xaml
+*.csproj
+*.sln
+*.resx
+*.sh
+*.bat
+*.cmd
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.ico
+*.icns
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.ldb
+*.dex
+*.apk
+*.so
+*.bin
+*.img
+*.patched
+*.backup
+
+# ---------------------------------------------------------------------------
+# 密钥、凭据与证书 / Secrets, credentials, and certificates
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+*.ppk
+**/secrets.json
+**/secrets.yml
+**/secrets.yaml
+**/credentials.json
+**/token.json
+**/tokens.json
+**/*token*.txt
+**/api-keys.json
+**/api_keys.json
+**/*api-key*.txt
+**/*api_key*.txt
+**/*apikey*.txt
+**/*password*.txt
+**/*password*.json
+**/*credential*.txt
+**/*secret*.txt
+*.token
+*.secret
+*.secrets
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+
+# ---------------------------------------------------------------------------
+# 个人配置、本地绝对路径与编辑器设置 / Personal/local configuration
+# ---------------------------------------------------------------------------
+*.local
+*.local.*
+*.user
+*.suo
+*.userprefs
+*.sln.docstates
+.vscode/
+.idea/
+*.code-workspace
+**/config.local.*
+**/appsettings.local.*
+**/appsettings.Development.json
+*.wevtlog
+*.har
+*.pcap
+*.pcapng
+*.dmp
+*.mdmp
+
+# ---------------------------------------------------------------------------
+# 日志、临时文件与操作系统杂项 / Logs, temporary files, OS metadata
+# ---------------------------------------------------------------------------
+*.log
+*.jsonl
+logs/
+log/
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.orig
+*.old
+*.orig.*
+*.rej
+*.swp
+*.swo
+*~
+~$*
+*.part
+*.partial
+*.crdownload
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+.Trash-*
+*.lnk
+
+# ---------------------------------------------------------------------------
+# 明确保留的公开结构与文档 / Explicitly allow intended documentation files
+# ---------------------------------------------------------------------------
+!README.md
+!CHANGELOG.md
+!CONTRIBUTING.md
+!/docs/
+!/docs/*.md
+!.gitignore
+!src/.gitkeep
+!Languages/.gitkeep
+!Resources/.gitkeep
+!.github/.gitkeep
