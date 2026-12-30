@@ -26,7 +26,7 @@
 
 ## 获取与分发
 
-当前**可公开下载的最新版**仍是 [Releases](https://github.com/wufionapke059-glitch/Y700-OneUI-Toolbox/releases/tag/v1.2.0) 中的 **v1.2.0 Lite**。v1.2.1 是 **Full 私人候选版**；在第三方资源再分发许可确认前，不公开发布。
+当前**可公开下载的最新版**仍是 [Releases](https://github.com/wufionapke059-glitch/Y700-OneUI-Toolbox/releases/tag/v1.2.0) 中的 **v1.2.0 Lite**。v1.2.1 是 **Full 私人候选版**；在第三方资源再分发许可确认前，不公开发布。核心源码保持闭源，不在本仓库公开。
 
 Full 内置 Android platform-tools、三星简体中文 XT9 词库、联想设备配色图片及收款码。随包声明注明仅供私人使用，请勿重新上传或分发 Full 及其内置第三方资源。本公开仓库仅含文档，不包含 v1.2.1 EXE 或压缩包。
 
@@ -38,6 +38,10 @@ Full 内置 Android platform-tools、三星简体中文 XT9 词库、联想设�
 
 [v1.2.0 Lite 安装指南](docs/installation.md) · [功能](docs/features.md) · [v1.2.1 兼容性](COMPATIBILITY.md) · [排查](docs/troubleshooting.md) · [免责声明](DISCLAIMER.md) · [第三方声明](THIRD_PARTY_NOTICES.md)
 
-## 许可证
+## 许可与源码公开状态
 
-Y700 OneUI Toolbox 是自由软件，按 **GNU 通用公共许可证 v3.0（GPL v3.0）** 授权（[LICENSE](LICENSE)）。第三方组件及内置资源的权利与许可另行适用，不因 GPL 而被重新授权。Copyright © 2026 渐云科技（JIAN YUN TECHNOLOGY）。感谢 xoey0814 维护 ROM。与联想、三星及 ROM 开发者无官方隶属或背书关系。
+Y700 OneUI Toolbox 永久免费供个人非商业使用。核心源码闭源，不在本仓库公开。任何商业使用须事先取得渐云科技（JIAN YUN TECHNOLOGY）的书面授权；保留自愿打赏，但打赏不改变许可权利，也不构成商业授权。
+
+本项目不属于 OSI 认证的开源许可项目。仓库中的 GPL-3.0 文本系此前 v1.2.1 维护阶段加入，现原样保留为历史记录。对于已经实际分发且已有效获得 GPL-3.0 授权的副本，其权利不被撤销或限制：权利人继续享有 GPL 授予的全部权利，包括商业使用。新的商业授权政策适用于尚未依据 GPL 授权的内容及未来最终确认的版本。根许可证文件的最终处理仍须项目所有者书面确认。
+
+第三方组件及内置资源仍适用各自的声明与许可，不因本项目而被重新授权。Copyright © 2026 渐云科技（JIAN YUN TECHNOLOGY）。感谢 xoey0814 维护 ROM。与联想、三星及 ROM 开发者无官方隶属或背书关系。

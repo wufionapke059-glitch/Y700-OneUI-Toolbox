@@ -26,7 +26,7 @@
 
 ## 배포 및 다운로드
 
-현재 **공개 다운로드 가능한 최신 빌드**는 [Releases](https://github.com/wufionapke059-glitch/Y700-OneUI-Toolbox/releases/tag/v1.2.0)의 **v1.2.0 Lite**입니다. v1.2.1은 **Full 개인용 후보 빌드**이며 제3자 리소스의 재배포 권한이 확인될 때까지 공개 배포하지 않습니다.
+현재 **공개 다운로드 가능한 최신 빌드**는 [Releases](https://github.com/wufionapke059-glitch/Y700-OneUI-Toolbox/releases/tag/v1.2.0)의 **v1.2.0 Lite**입니다. v1.2.1은 **Full 개인용 후보 빌드**이며 제3자 리소스의 재배포 권한이 확인될 때까지 공개 배포하지 않습니다. 핵심 소스 코드는 비공개로 유지되며 공개 저장소에 게시되지 않습니다.
 
 Full에는 Android 플랫폼 도구, 삼성 중국어 간체 XT9 사전, Lenovo 기기 색상 이미지와 결제용 QR 코드가 포함됩니다. 포함된 고지에는 개인용으로만 사용하도록 명시되어 있으므로 Full과 그 안의 제3자 리소스를 다시 업로드하거나 배포하지 마세요. 이 공개 저장소는 문서만 포함하며 v1.2.1 EXE나 압축 파일은 없습니다.
 
@@ -38,6 +38,10 @@ Full에는 Android 플랫폼 도구, 삼성 중국어 간체 XT9 사전, Lenovo 
 
 [v1.2.0 Lite 설치 안내](docs/installation.md) · [기능](docs/features.md) · [v1.2.1 호환성](COMPATIBILITY.md) · [문제 해결](docs/troubleshooting.md) · [면책 안내](DISCLAIMER.md) · [타사 고지](THIRD_PARTY_NOTICES.md)
 
-## 라이선스
+## 라이선스 및 소스 공개 상태
 
-Y700 OneUI Toolbox는 **GNU General Public License v3.0(GPL v3.0)**에 따라 배포되는 자유 소프트웨어입니다([LICENSE](LICENSE)). 제3자 구성 요소와 포함된 리소스는 각자의 고지와 조건을 따르며 GPL에 의해 재허가되지 않습니다. Copyright © 2026 JIAN YUN TECHNOLOGY(渐云科技). ROM을 관리해 주시는 xoey0814 님께 감사드립니다. Lenovo, 삼성 또는 ROM 개발자와의 공식 제휴나 보증은 없습니다.
+Y700 OneUI Toolbox는 개인적·비상업적 용도로 영구히 무료 제공됩니다. 핵심 소스 코드는 비공개이며 이 저장소에 공개되지 않습니다. 모든 상업적 이용은 JIAN YUN TECHNOLOGY(渐云科技)의 사전 서면 승인이 필요합니다. 자발적 후원은 유지되지만 라이선스 권리를 변경하거나 상업적 권한을 부여하지 않습니다.
+
+이 프로젝트는 OSI가 인증한 오픈 소스 라이선스로 제공되지 않습니다. 이 저장소의 GPL-3.0 텍스트는 이전 v1.2.1 유지관리 단계에서 추가된 것으로, 역사 기록으로서 원문 그대로 보존됩니다. 이미 실제 배포되어 GPL-3.0 권한을 유효하게 부여받은 사본의 권리는 철회되거나 제한되지 않으며, 해당 수령자는 상업적 이용을 포함해 GPL이 부여한 모든 권리를 그대로 유지합니다. 새로운 상업적 이용 승인 정책은 아직 GPL로 라이선스되지 않은 자료와 향후 최종 확정되는 릴리스에 적용됩니다. 루트 라이선스 파일의 최종 처리는 소유자의 서면 확인이 필요합니다.
+
+제3자 구성 요소와 포함된 리소스는 각자의 고지와 조건을 따르며 이 프로젝트에 의해 재허가되지 않습니다. Copyright © 2026 JIAN YUN TECHNOLOGY(渐云科技). ROM을 관리해 주시는 xoey0814 님께 감사드립니다. Lenovo, 삼성 또는 ROM 개발자와의 공식 제휴나 보증은 없습니다.

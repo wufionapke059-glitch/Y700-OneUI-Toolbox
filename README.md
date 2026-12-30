@@ -26,7 +26,7 @@ See [COMPATIBILITY.md](COMPATIBILITY.md) for exact v1.14 gates and retained poli
 
 ## Availability and distribution
 
-The latest **publicly available** binary is the **v1.2.0 Lite** build in [Releases](https://github.com/wufionapke059-glitch/Y700-OneUI-Toolbox/releases/tag/v1.2.0). The v1.2.1 package is a **Full private-use candidate** and is not publicly distributed while third-party redistribution permission remains unresolved.
+The latest **publicly available** binary is the **v1.2.0 Lite** build in [Releases](https://github.com/wufionapke059-glitch/Y700-OneUI-Toolbox/releases/tag/v1.2.0). The v1.2.1 package is a **Full private-use candidate** and is not publicly distributed while third-party redistribution permission remains unresolved. The core source code remains closed and is not published.
 
 Full bundles Android platform-tools, Samsung Simplified Chinese XT9 dictionaries, Lenovo device-color images, and payment QR codes. Their notices state that the package is for private use only. Do not re-upload or redistribute Full or its bundled third-party assets. The public repository contains documentation only and no v1.2.1 EXE or archive.
 
@@ -38,6 +38,10 @@ The following public guide links and screenshots describe the available v1.2.0 L
 
 [Public v1.2.0 Lite installation](docs/installation.md) · [Features](docs/features.md) · [v1.2.1 compatibility](COMPATIBILITY.md) · [Troubleshooting](docs/troubleshooting.md) · [Disclaimer](DISCLAIMER.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
-## License
+## Licensing and source availability
 
-Y700 OneUI Toolbox is free software licensed under the **GNU General Public License v3.0** ([LICENSE](LICENSE)). Third-party components and bundled assets remain subject to their own notices and are not relicensed by the GPL. Copyright © 2026 JIAN YUN TECHNOLOGY (渐云科技). Thanks to xoey0814 for maintaining the ROM. No official affiliation or endorsement by Lenovo, Samsung, or the ROM developer is claimed.
+Y700 OneUI Toolbox is provided free of charge for personal, non-commercial use. Its core source code is closed and is not published in this repository. Any commercial use requires prior written authorization from JIAN YUN TECHNOLOGY (渐云科技); voluntary donations remain available but do not change license rights or grant commercial rights.
+
+The project is not offered under an OSI-approved open-source license. The GPL-3.0 text in this repository was added during an earlier v1.2.1 maintenance state and is preserved unchanged as a historical record. For copies already actually distributed with valid GPL-3.0 grants, those rights are not revoked or restricted: recipients retain all rights granted by the GPL, including commercial use. The new commercial-authorization policy applies to material not already licensed under the GPL and to future releases as finally confirmed. Final disposition of the root license file remains subject to the owner's written confirmation.
+
+Third-party components and bundled assets remain subject to their own notices and are not relicensed by the project. Copyright © 2026 JIAN YUN TECHNOLOGY (渐云科技). Thanks to xoey0814 for maintaining the ROM. No official affiliation or endorsement by Lenovo, Samsung, or the ROM developer is claimed.
