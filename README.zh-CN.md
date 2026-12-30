@@ -26,15 +26,15 @@
 
 ## 获取与分发
 
-当前**可公开下载的最新版**仍是 [Releases](https://github.com/wufionapke059-glitch/Y700-OneUI-Toolbox/releases/tag/v1.2.0) 中的 **v1.2.0 Lite**。v1.2.1 是 **Full 私人候选版**；在第三方资源再分发许可确认前，不公开发布。核心源码保持闭源，不在本仓库公开。
+当前最新公开版本是 **v1.2.1 Full**：请从 [v1.2.1 Release](https://github.com/wufionapke059-glitch/Y700-OneUI-Toolbox/releases/tag/v1.2.1) 下载 `Y700_OneUI_Toolbox_v1.2.1_Full.zip`，并用随附的公开 SHA-256 文件核对。SHA-256：`1D3B59804BAADD78FF18B8EB097535E66F4D05C074701D10433506DF864AE73E`。[v1.2.0 Lite Release](https://github.com/wufionapke059-glitch/Y700-OneUI-Toolbox/releases/tag/v1.2.0) 作为历史版本继续保留。核心源码保持闭源，不在本仓库公开。
 
-Full 内置 Android platform-tools、三星简体中文 XT9 词库、联想设备配色图片及收款码。随包声明注明仅供私人使用，请勿重新上传或分发 Full 及其内置第三方资源。本公开仓库仅含文档，不包含 v1.2.1 EXE 或压缩包。
+Full 内置 Android platform-tools、三星简体中文 XT9 词库、联想设备配色图片及微信／支付宝收款码与中心头像。包内原始声明均完整保留，其中注明仅供私人使用及／或再分发或展示授权尚未确认。项目所有者已知悉上述许可风险并确认公开本次发行。公开本身不表示第三方授权已经取得，不重新许可任何第三方素材，也不撤销已经授予的 GPL 权利。使用者应自行遵守适用的第三方条款。本公开仓库 Git 树仅含文档，不含 v1.2.1 源码、EXE 或压缩包；Full ZIP 仅作为 Release 附件分发。
 
-以下公开指南、截图及摘要对应现有的 v1.2.0 Lite，截图使用模拟数据：
+以下公开指南、截图及摘要对应历史 v1.2.0 Lite，截图使用模拟数据：
 
 ![Y700 · Lite · Demo](screenshots/zh-CN/0-Home.png)
 
-[v1.2.0 Lite 外观修复说明](docs/visualfix.md) · [键盘修复说明](docs/keyboardfix.md) · [v1.2.0 Lite SHA-256](release/SHA256SUMS.txt) · [v1.2.0 技术说明](docs/technical-notes/README.md)
+[历史 v1.2.0 Lite 外观修复说明](docs/visualfix.md) · [键盘修复说明](docs/keyboardfix.md) · [v1.2.0 Lite SHA-256](release/SHA256SUMS.txt) · [v1.2.0 技术说明](docs/technical-notes/README.md)
 
 [v1.2.0 Lite 安装指南](docs/installation.md) · [功能](docs/features.md) · [v1.2.1 兼容性](COMPATIBILITY.md) · [排查](docs/troubleshooting.md) · [免责声明](DISCLAIMER.md) · [第三方声明](THIRD_PARTY_NOTICES.md)
 

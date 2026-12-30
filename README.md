@@ -26,15 +26,15 @@ See [COMPATIBILITY.md](COMPATIBILITY.md) for exact v1.14 gates and retained poli
 
 ## Availability and distribution
 
-The latest **publicly available** binary is the **v1.2.0 Lite** build in [Releases](https://github.com/wufionapke059-glitch/Y700-OneUI-Toolbox/releases/tag/v1.2.0). The v1.2.1 package is a **Full private-use candidate** and is not publicly distributed while third-party redistribution permission remains unresolved. The core source code remains closed and is not published.
+The latest public release is **v1.2.1 Full**: download `Y700_OneUI_Toolbox_v1.2.1_Full.zip` from the [v1.2.1 Release](https://github.com/wufionapke059-glitch/Y700-OneUI-Toolbox/releases/tag/v1.2.1) and verify it against the accompanying public SHA-256 file. SHA-256: `1D3B59804BAADD78FF18B8EB097535E66F4D05C074701D10433506DF864AE73E`. The [v1.2.0 Lite Release](https://github.com/wufionapke059-glitch/Y700-OneUI-Toolbox/releases/tag/v1.2.0) remains available as a historical version. The core source code remains closed and is not published.
 
-Full bundles Android platform-tools, Samsung Simplified Chinese XT9 dictionaries, Lenovo device-color images, and payment QR codes. Their notices state that the package is for private use only. Do not re-upload or redistribute Full or its bundled third-party assets. The public repository contains documentation only and no v1.2.1 EXE or archive.
+Full bundles Android platform-tools, Samsung Simplified Chinese XT9 dictionaries, Lenovo device-color images, and WeChat/Alipay payment QR codes and their center avatars. Their original notices are retained in the archive and state private use only and/or unconfirmed redistribution or display permission. The project owner has authorized this public release while aware of those unresolved licensing risks. Publication does not assert that those third-party permissions have been granted, does not relicense any third-party material, and does not revoke any GPL rights already granted. Users are responsible for complying with applicable third-party terms. The public repository contains documentation only and no v1.2.1 source, EXE, or archive inside the Git tree; the Full ZIP is distributed only as a Release asset.
 
-The following public guide links and screenshots describe the available v1.2.0 Lite edition and use simulated data:
+The following public guide links and screenshots describe the historical v1.2.0 Lite edition and use simulated data:
 
 ![Y700 · Lite · Demo](screenshots/en/0-Home.png)
 
-[Public v1.2.0 Lite VisualFix notes](docs/visualfix.md) · [KeyboardFix notes](docs/keyboardfix.md) · [v1.2.0 Lite SHA-256](release/SHA256SUMS.txt) · [v1.2.0 technical notes](docs/technical-notes/README.md)
+[Historical v1.2.0 Lite VisualFix notes](docs/visualfix.md) · [KeyboardFix notes](docs/keyboardfix.md) · [v1.2.0 Lite SHA-256](release/SHA256SUMS.txt) · [v1.2.0 technical notes](docs/technical-notes/README.md)
 
 [Public v1.2.0 Lite installation](docs/installation.md) · [Features](docs/features.md) · [v1.2.1 compatibility](COMPATIBILITY.md) · [Troubleshooting](docs/troubleshooting.md) · [Disclaimer](DISCLAIMER.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 

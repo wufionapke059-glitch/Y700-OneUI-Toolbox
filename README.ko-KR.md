@@ -26,15 +26,15 @@
 
 ## 배포 및 다운로드
 
-현재 **공개 다운로드 가능한 최신 빌드**는 [Releases](https://github.com/wufionapke059-glitch/Y700-OneUI-Toolbox/releases/tag/v1.2.0)의 **v1.2.0 Lite**입니다. v1.2.1은 **Full 개인용 후보 빌드**이며 제3자 리소스의 재배포 권한이 확인될 때까지 공개 배포하지 않습니다. 핵심 소스 코드는 비공개로 유지되며 공개 저장소에 게시되지 않습니다.
+현재 최신 공개 버전은 **v1.2.1 Full**입니다. [v1.2.1 Release](https://github.com/wufionapke059-glitch/Y700-OneUI-Toolbox/releases/tag/v1.2.1)에서 `Y700_OneUI_Toolbox_v1.2.1_Full.zip`을 내려받고 함께 제공되는 공개 SHA-256 파일로 확인하세요. SHA-256: `1D3B59804BAADD78FF18B8EB097535E66F4D05C074701D10433506DF864AE73E`. [v1.2.0 Lite Release](https://github.com/wufionapke059-glitch/Y700-OneUI-Toolbox/releases/tag/v1.2.0)는 역사 버전으로 계속 제공됩니다. 핵심 소스 코드는 비공개로 유지되며 공개 저장소에 게시되지 않습니다.
 
-Full에는 Android 플랫폼 도구, 삼성 중국어 간체 XT9 사전, Lenovo 기기 색상 이미지와 결제용 QR 코드가 포함됩니다. 포함된 고지에는 개인용으로만 사용하도록 명시되어 있으므로 Full과 그 안의 제3자 리소스를 다시 업로드하거나 배포하지 마세요. 이 공개 저장소는 문서만 포함하며 v1.2.1 EXE나 압축 파일은 없습니다.
+Full에는 Android 플랫폼 도구, 삼성 중국어 간체 XT9 사전, Lenovo 기기 색상 이미지, WeChat/Alipay 결제용 QR 코드와 중앙 아바타가 포함됩니다. 패키지의 원래 고지는 모두 보존되어 있으며 개인용 사용 및/또는 재배포·전시 권한이 아직 확인되지 않았다고 명시합니다. 프로젝트 소유자는 이러한 라이선스 위험을 인지한 상태에서 이번 공개를 승인했습니다. 공개는 제3자 권한이 부여되었음을 주장하지 않으며 제3자 자료를 재허가하지 않고 이미 부여된 GPL 권리를 철회하지 않습니다. 사용자는 해당 제3자 약관을 준수할 책임이 있습니다. 공개 저장소의 Git 트리에는 문서만 포함되며 v1.2.1 소스, EXE 또는 압축 파일은 없습니다. Full ZIP은 Release 첨부 파일로만 배포됩니다.
 
-아래 공개 안내, 스크린샷 및 해시는 현재 제공 중인 v1.2.0 Lite에 해당하며 스크린샷은 모의 데이터를 사용합니다.
+아래 공개 안내, 스크린샷 및 해시는 역사적 v1.2.0 Lite에 해당하며 스크린샷은 모의 데이터를 사용합니다.
 
 ![Y700 · Lite · Demo](screenshots/ko/0-Home.png)
 
-[v1.2.0 Lite VisualFix 안내](docs/visualfix.md) · [KeyboardFix 안내](docs/keyboardfix.md) · [v1.2.0 Lite SHA-256](release/SHA256SUMS.txt) · [v1.2.0 기술 참고](docs/technical-notes/README.md)
+[역사 v1.2.0 Lite VisualFix 안내](docs/visualfix.md) · [KeyboardFix 안내](docs/keyboardfix.md) · [v1.2.0 Lite SHA-256](release/SHA256SUMS.txt) · [v1.2.0 기술 참고](docs/technical-notes/README.md)
 
 [v1.2.0 Lite 설치 안내](docs/installation.md) · [기능](docs/features.md) · [v1.2.1 호환성](COMPATIBILITY.md) · [문제 해결](docs/troubleshooting.md) · [면책 안내](DISCLAIMER.md) · [타사 고지](THIRD_PARTY_NOTICES.md)
 
