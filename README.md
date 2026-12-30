@@ -1,19 +1,43 @@
-# Y700 OneUI Toolbox · v1.2.0
+# Y700 OneUI Toolbox · v1.2.1
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [한국어](README.ko-KR.md)
 
-A Windows x64 companion for the Lenovo Legion Y700 (4th gen, TB322FC) running a One UI 9 port. Monitor the tablet, inspect the device image and verify Samsung Keyboard resources.
+A Windows x64 companion for the Lenovo Legion Y700 (4th gen, TB322FC) running a One UI 9 port. It is an independent project by JIAN YUN TECHNOLOGY (渐云科技) for monitoring the tablet, inspecting system resources, and performing policy-gated repairs on authorized devices.
 
-**On Release v1.13 both repair modules are read only. The upgraded tablet retained its Carbon Black image and all three Simplified Chinese resources. A clean installation was not tested.**
+## What's new in v1.2.1
 
-Download Lite from Releases, check the ZIP hash and extract it. Select English in the sidebar. Import Android platform-tools 37.0.1 in Settings. Connect the tablet, allow USB debugging on a trusted PC, select the device and refresh.
+- Added compatibility support for **One UI 9 port Release v1.14**.
+- Improved Android 17 device identification and adapted to newer **SELinux Enforcing** environments.
+- Fixed readings for battery, GPU frequency, and ZRAM; added authorized-root read-only supplemental sampling.
+- Improved RAM Plus information display.
+- Opened **Carbon Black / Ice White device-image switching** and **identical-content reinstallation of the complete Simplified Chinese keyboard dictionary** for Release v1.14.
+- Added dictionary installation for Release v1.14 when all three dictionary files are absent and the safety conditions are met: the app data files directory is valid, `zh_cn` is absent, and there are no conflicting records.
+- Unknown ROMs and abnormal resource states remain write-protected. Partial fills, overwriting damaged files, and manual removal remain blocked.
 
-Basic monitoring works without root. Protected files and repairs require authorized root access. Lite excludes ADB, device pictures, dictionaries and payment codes. Use only authorized resources. Screenshots use simulated data.
+## Validation status
+
+**Verified on a real Release v1.14 TB322FC (Android 17, One UI 9.0, SELinux Enforcing, authorized root):** Carbon Black → Ice White → restoration of Carbon Black from an independent snapshot passed, and the user confirmed both colors displayed normally. Identical-content reinstallation of the complete Simplified Chinese dictionary passed with snapshot readback, inode replacement, hash/permission/context checks, and normal keyboard use confirmed by the user.
+
+**Isolated PC tests only — not accepted on real hardware:** fresh dictionary installation, including the new v1.14 path when all three dictionary files are absent, and interruption/fault rollback. Real-device installation with missing dictionaries was not tested.
+
+**Not yet verified on a real device:** a real USB disconnection and on-device fault recovery. The v1.14 write acceptance used a dedicated acceptance build invoking the production `Engine.Perform` transaction; the final incremental executable was not used for repeated device writes. This increment did not repeat restoration to the original pre-repair state or the complete multilingual UI test matrix.
+
+See [COMPATIBILITY.md](COMPATIBILITY.md) for exact v1.14 gates and retained policies for other releases.
+
+## Availability and distribution
+
+The latest **publicly available** binary is the **v1.2.0 Lite** build in [Releases](https://github.com/wufionapke059-glitch/Y700-OneUI-Toolbox/releases/tag/v1.2.0). The v1.2.1 package is a **Full private-use candidate** and is not publicly distributed while third-party redistribution permission remains unresolved.
+
+Full bundles Android platform-tools, Samsung Simplified Chinese XT9 dictionaries, Lenovo device-color images, and payment QR codes. Their notices state that the package is for private use only. Do not re-upload or redistribute Full or its bundled third-party assets. The public repository contains documentation only and no v1.2.1 EXE or archive.
+
+The following public guide links and screenshots describe the available v1.2.0 Lite edition and use simulated data:
 
 ![Y700 · Lite · Demo](screenshots/en/0-Home.png)
 
-[VisualFix](docs/visualfix.md) · [KeyboardFix](docs/keyboardfix.md) · [SHA-256](release/SHA256SUMS.txt) · [Technical notes](docs/technical-notes/README.md)
+[Public v1.2.0 Lite VisualFix notes](docs/visualfix.md) · [KeyboardFix notes](docs/keyboardfix.md) · [v1.2.0 Lite SHA-256](release/SHA256SUMS.txt) · [v1.2.0 technical notes](docs/technical-notes/README.md)
 
-[Installation](docs/installation.md) · [Features](docs/features.md) · [Compatibility](COMPATIBILITY.md) · [Troubleshooting](docs/troubleshooting.md) · [Disclaimer](DISCLAIMER.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+[Public v1.2.0 Lite installation](docs/installation.md) · [Features](docs/features.md) · [v1.2.1 compatibility](COMPATIBILITY.md) · [Troubleshooting](docs/troubleshooting.md) · [Disclaimer](DISCLAIMER.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
-Free independent project by JIAN YUN TECHNOLOGY. Thanks to xoey0814 for maintaining the ROM. No official affiliation or endorsement. This documentation repository grants no source license.
+## License
+
+Y700 OneUI Toolbox is free software licensed under the **GNU General Public License v3.0** ([LICENSE](LICENSE)). Third-party components and bundled assets remain subject to their own notices and are not relicensed by the GPL. Copyright © 2026 JIAN YUN TECHNOLOGY (渐云科技). Thanks to xoey0814 for maintaining the ROM. No official affiliation or endorsement by Lenovo, Samsung, or the ROM developer is claimed.
